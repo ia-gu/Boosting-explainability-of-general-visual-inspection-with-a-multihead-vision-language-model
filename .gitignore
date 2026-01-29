@@ -1,0 +1,11 @@
+*.pth
+*.pt
+
+model_weights
+*result*
+checkpoints*
+datasets*
+jsons*
+openai
+wandb
+old_contents
